@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+body {
+  background: #0d0d0d;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ffcc00;
+}
